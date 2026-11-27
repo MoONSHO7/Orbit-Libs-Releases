@@ -4,6 +4,7 @@ Release downloads and issue tracker for LibOrbitGlow and LibOrbitColorPicker (MI
 [Browse the Orbit-Media gallery](https://moonsho7.github.io/Orbit-Media/) to see examples of the glows.
 
 Color picker with class color smart pins and built in gradient mode.
+
 <img width="323" height="328" alt="image" src="https://github.com/user-attachments/assets/4a27b245-c0ee-4397-b060-38ae1d9d6e0b" />
 
 
